@@ -1,0 +1,23 @@
+import { Button } from "@/components/ui/button";
+
+export default function CTAFooter() {
+  return (
+    <section className="bg-tech-blue text-white py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 className="text-3xl md:text-4xl font-bold mb-4" data-testid="text-cta-title">
+          Ready to Transform Your Business?
+        </h2>
+        <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto" data-testid="text-cta-description">
+          Join hundreds of companies that have modernized their operations with our IT solutions. Get started with a free consultation today.
+        </p>
+        <Button 
+          size="lg"
+          className="bg-tech-green text-white hover:bg-green-600 transition-all duration-300 transform hover:scale-105"
+          data-testid="button-schedule-consultation"
+        >
+          Schedule Free Consultation
+        </Button>
+      </div>
+    </section>
+  );
+}
