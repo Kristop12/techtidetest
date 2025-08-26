@@ -83,10 +83,14 @@ export default function Home() {
       <section className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
         <div className="absolute inset-0 bg-grid-pattern opacity-5 dark:opacity-10"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-6xl md:text-8xl font-bold mb-8 bg-gradient-to-r from-gray-900 via-tech-blue to-tech-blue-dark dark:from-white dark:via-blue-400 dark:to-blue-300 bg-clip-text text-transparent leading-tight" data-testid="text-hero-title">
-            Think Different.
+          <h1 className="text-6xl md:text-8xl font-bold mb-8 leading-tight cursor-pointer" data-testid="text-hero-title">
+            <span className="block bg-gradient-to-r from-gray-900 via-tech-blue to-tech-blue-dark dark:from-white dark:via-blue-400 dark:to-blue-300 bg-clip-text text-transparent hover:from-tech-blue hover:via-tech-green hover:to-purple-600 dark:hover:from-tech-green dark:hover:via-yellow-400 dark:hover:to-pink-500 transition-all duration-700 ease-in-out transform hover:scale-105 hover:-translate-y-2">
+              Think Different.
+            </span>
             <br />
-            <span className="text-5xl md:text-7xl">Build Better.</span>
+            <span className="block text-5xl md:text-7xl bg-gradient-to-r from-gray-900 via-tech-blue to-tech-blue-dark dark:from-white dark:via-blue-400 dark:to-blue-300 bg-clip-text text-transparent hover:from-purple-600 hover:via-pink-500 hover:to-tech-green dark:hover:from-pink-500 dark:hover:via-purple-400 dark:hover:to-tech-blue transition-all duration-700 ease-in-out transform hover:scale-110 hover:-translate-y-1">
+              Build Better.
+            </span>
           </h1>
           
           <p className="text-2xl md:text-3xl text-gray-600 dark:text-gray-300 mb-12 max-w-4xl mx-auto font-light leading-relaxed" data-testid="text-hero-subtitle">
