@@ -27,7 +27,7 @@ export default function HeroSection() {
               <Button 
                 size="lg"
                 variant="outline"
-                className="border-2 border-white text-white hover:bg-white hover:text-tech-blue transition-all duration-300"
+                className="border-2 border-white text-white hover:bg-white hover:text-black dark:hover:text-white dark:hover:bg-gray-700 transition-all duration-300"
                 data-testid="button-view-services"
               >
                 View Our Services
