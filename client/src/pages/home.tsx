@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { WatchDemoButton } from "@/components/video-demo-modal";
 import { 
   ArrowRight, 
   Cloud, 
@@ -107,15 +108,10 @@ export default function Home() {
               Get Started Today
               <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
             </Button>
-            <Button 
+            <WatchDemoButton 
               size="lg"
-              variant="outline"
-              className="group border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-900 hover:text-white hover:border-gray-900 dark:hover:bg-white dark:hover:text-gray-900 dark:hover:border-white text-lg px-8 py-4 rounded-full transition-all duration-300"
-              data-testid="button-watch-demo"
-            >
-              <Play className="mr-2 h-5 w-5" />
-              Watch Demo
-            </Button>
+              className="border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-900 hover:text-white hover:border-gray-900 dark:hover:bg-white dark:hover:text-gray-900 dark:hover:border-white text-lg px-8 py-4 rounded-full transition-all duration-300"
+            />
           </div>
           
           {/* Stats */}
