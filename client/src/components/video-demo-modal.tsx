@@ -1,7 +1,8 @@
 import { useState } from "react";
-import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger, DialogDescription } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { Play, X } from "lucide-react";
+import { VisuallyHidden } from "@radix-ui/react-visually-hidden";
 
 interface VideoDemoModalProps {
   trigger: React.ReactNode;
@@ -16,6 +17,10 @@ export function VideoDemoModal({ trigger }: VideoDemoModalProps) {
         {trigger}
       </DialogTrigger>
       <DialogContent className="max-w-4xl w-full p-0 bg-black border-0">
+        <VisuallyHidden>
+          <DialogTitle>TechTide Innovations Video Demo</DialogTitle>
+          <DialogDescription>Watch our company overview and IT solutions demonstration video</DialogDescription>
+        </VisuallyHidden>
         <div className="relative">
           <Button
             variant="ghost"

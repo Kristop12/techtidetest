@@ -83,10 +83,6 @@ export default function Home() {
       <section className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
         <div className="absolute inset-0 bg-grid-pattern opacity-5 dark:opacity-10"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <Badge className="mb-8 bg-tech-blue/10 text-tech-blue border-tech-blue/20 hover:bg-tech-blue/20 transition-all duration-300" data-testid="badge-hero">
-            Trusted IT Solutions Partner Since 2009
-          </Badge>
-          
           <h1 className="text-6xl md:text-8xl font-bold mb-8 bg-gradient-to-r from-gray-900 via-tech-blue to-tech-blue-dark dark:from-white dark:via-blue-400 dark:to-blue-300 bg-clip-text text-transparent leading-tight" data-testid="text-hero-title">
             Think Different.
             <br />
