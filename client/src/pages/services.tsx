@@ -88,7 +88,7 @@ export default function Services() {
   return (
     <div className="pt-8">
       {/* Hero Section */}
-      <section className="py-16 bg-gradient-to-br from-tech-blue to-tech-blue-dark text-white">
+      <section className="py-16 bg-gradient-to-br from-tech-blue to-tech-blue-dark dark:from-gray-800 dark:to-gray-900 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold mb-6" data-testid="text-services-hero-title">
             Comprehensive IT Solutions
