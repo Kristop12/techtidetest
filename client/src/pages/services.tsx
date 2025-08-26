@@ -139,7 +139,11 @@ export default function Services() {
                       </div>
                     </div>
                     
-                    <Button className="bg-tech-blue text-white hover:bg-tech-blue-dark" data-testid={`button-quote-${index}`}>
+                    <Button 
+                      className="bg-tech-blue text-white hover:bg-tech-blue-dark" 
+                      data-testid={`button-quote-${index}`}
+                      onClick={() => window.location.href = '/consultation'}
+                    >
                       Request a Quote
                     </Button>
                   </div>

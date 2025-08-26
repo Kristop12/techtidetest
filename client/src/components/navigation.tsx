@@ -53,7 +53,11 @@ export default function Navigation() {
               </Link>
             ))}
             <ThemeToggle />
-            <Button className="bg-tech-blue text-white hover:bg-tech-blue-dark dark:bg-tech-blue dark:text-white dark:hover:bg-tech-blue-dark" data-testid="button-get-started">
+            <Button 
+              className="bg-tech-blue text-white hover:bg-tech-blue-dark dark:bg-tech-blue dark:text-white dark:hover:bg-tech-blue-dark" 
+              data-testid="button-get-started"
+              onClick={() => window.location.href = '/consultation'}
+            >
               Get Started
             </Button>
           </div>
@@ -96,6 +100,7 @@ export default function Navigation() {
             <Button 
               className="w-full text-left bg-tech-blue text-white hover:bg-tech-blue-dark dark:bg-tech-blue dark:text-white dark:hover:bg-tech-blue-dark justify-start"
               data-testid="button-mobile-get-started"
+              onClick={() => window.location.href = '/consultation'}
             >
               Get Started
             </Button>

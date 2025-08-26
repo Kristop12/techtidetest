@@ -69,6 +69,7 @@ export default function ServicesHighlight() {
                     variant="ghost" 
                     className="text-tech-blue hover:text-tech-blue-dark p-0 h-auto font-semibold"
                     data-testid={`button-learn-more-${index}`}
+                    onClick={() => window.location.href = '/services'}
                   >
                     Learn More →
                   </Button>

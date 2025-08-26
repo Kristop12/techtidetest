@@ -21,6 +21,7 @@ export default function HeroSection() {
                 size="lg"
                 className="bg-tech-green text-white hover:bg-green-600 transition-all duration-300 transform hover:scale-105"
                 data-testid="button-get-consultation"
+                onClick={() => window.location.href = '/consultation'}
               >
                 Get Free Consultation
               </Button>
@@ -29,6 +30,7 @@ export default function HeroSection() {
                 variant="outline"
                 className="border-2 border-white text-white hover:bg-white hover:text-black dark:hover:text-white dark:hover:bg-gray-700 transition-all duration-300"
                 data-testid="button-view-services"
+                onClick={() => window.location.href = '/services'}
               >
                 View Our Services
               </Button>

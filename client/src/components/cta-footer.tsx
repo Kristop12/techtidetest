@@ -14,6 +14,7 @@ export default function CTAFooter() {
           size="lg"
           className="bg-tech-green text-white hover:bg-green-600 transition-all duration-300 transform hover:scale-105"
           data-testid="button-schedule-consultation"
+          onClick={() => window.location.href = '/consultation'}
         >
           Schedule Free Consultation
         </Button>
