@@ -113,9 +113,9 @@ export default function Home() {
           {/* Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
             {heroStats.map((stat, index) => (
-              <div key={index} className="text-center" data-testid={`stat-${index}`}>
-                <div className="text-4xl md:text-5xl font-bold text-tech-blue mb-2">{stat.value}</div>
-                <div className="text-gray-600 dark:text-gray-400 font-medium">{stat.label}</div>
+              <div key={index} className="text-center group cursor-pointer transform hover:scale-110 hover:-translate-y-2 transition-all duration-300" data-testid={`stat-${index}`}>
+                <div className="text-4xl md:text-5xl font-bold text-tech-blue mb-2 group-hover:text-tech-blue-dark transition-colors duration-300 group-hover:scale-125">{stat.value}</div>
+                <div className="text-gray-600 dark:text-gray-400 font-medium group-hover:text-gray-800 dark:group-hover:text-gray-200 transition-colors duration-300">{stat.label}</div>
               </div>
             ))}
           </div>
@@ -141,21 +141,21 @@ export default function Home() {
             {services.map((service, index) => {
               const IconComponent = service.icon;
               return (
-                <Card key={index} className="group bg-gradient-to-br from-white to-gray-50 dark:from-gray-900 dark:to-gray-800 border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:-translate-y-2 overflow-hidden" data-testid={`card-service-${index}`}>
+                <Card key={index} className="group bg-gradient-to-br from-white to-gray-50 dark:from-gray-900 dark:to-gray-800 border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:-translate-y-4 hover:scale-105 overflow-hidden cursor-pointer hover:bg-gradient-to-br hover:from-blue-50 hover:to-indigo-50 dark:hover:from-blue-950/20 dark:hover:to-indigo-950/20" data-testid={`card-service-${index}`}>
                   <div className="aspect-video overflow-hidden">
                     <img
                       src={service.image}
                       alt={service.title}
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                      className="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 group-hover:rotate-1 group-hover:brightness-110"
                       data-testid={`img-service-${index}`}
                     />
                   </div>
                   <CardContent className="p-8">
                     <div className="flex items-center mb-4">
-                      <div className="bg-tech-blue/10 dark:bg-tech-blue/20 p-3 rounded-2xl mr-4">
-                        <IconComponent className="h-8 w-8 text-tech-blue" />
+                      <div className="bg-tech-blue/10 dark:bg-tech-blue/20 p-3 rounded-2xl mr-4 group-hover:bg-tech-blue/20 group-hover:scale-110 group-hover:rotate-6 transition-all duration-300">
+                        <IconComponent className="h-8 w-8 text-tech-blue group-hover:text-tech-blue-dark transition-colors duration-300" />
                       </div>
-                      <h3 className="text-2xl font-bold text-gray-900 dark:text-white" data-testid={`text-service-title-${index}`}>
+                      <h3 className="text-2xl font-bold text-gray-900 dark:text-white group-hover:text-tech-blue dark:group-hover:text-tech-blue transition-colors duration-300" data-testid={`text-service-title-${index}`}>
                         {service.title}
                       </h3>
                     </div>
@@ -195,21 +195,21 @@ export default function Home() {
                 We leverage cutting-edge technologies and industry best practices to deliver solutions that scale with your business and adapt to tomorrow's challenges.
               </p>
               <div className="grid grid-cols-2 gap-6 mb-8">
-                <div className="flex items-center" data-testid="feature-scalability">
-                  <TrendingUp className="h-6 w-6 mr-3 text-tech-green" />
-                  <span className="text-lg">99.9% Uptime</span>
+                <div className="flex items-center group cursor-pointer hover:scale-105 transition-all duration-300" data-testid="feature-scalability">
+                  <TrendingUp className="h-6 w-6 mr-3 text-tech-green group-hover:scale-125 group-hover:rotate-12 transition-all duration-300" />
+                  <span className="text-lg group-hover:text-white transition-colors duration-300">99.9% Uptime</span>
                 </div>
-                <div className="flex items-center" data-testid="feature-security">
-                  <Shield className="h-6 w-6 mr-3 text-tech-green" />
-                  <span className="text-lg">Enterprise Security</span>
+                <div className="flex items-center group cursor-pointer hover:scale-105 transition-all duration-300" data-testid="feature-security">
+                  <Shield className="h-6 w-6 mr-3 text-tech-green group-hover:scale-125 group-hover:rotate-12 transition-all duration-300" />
+                  <span className="text-lg group-hover:text-white transition-colors duration-300">Enterprise Security</span>
                 </div>
-                <div className="flex items-center" data-testid="feature-performance">
-                  <Zap className="h-6 w-6 mr-3 text-tech-green" />
-                  <span className="text-lg">Lightning Fast</span>
+                <div className="flex items-center group cursor-pointer hover:scale-105 transition-all duration-300" data-testid="feature-performance">
+                  <Zap className="h-6 w-6 mr-3 text-tech-green group-hover:scale-125 group-hover:rotate-12 transition-all duration-300" />
+                  <span className="text-lg group-hover:text-white transition-colors duration-300">Lightning Fast</span>
                 </div>
-                <div className="flex items-center" data-testid="feature-support">
-                  <Users className="h-6 w-6 mr-3 text-tech-green" />
-                  <span className="text-lg">24/7 Support</span>
+                <div className="flex items-center group cursor-pointer hover:scale-105 transition-all duration-300" data-testid="feature-support">
+                  <Users className="h-6 w-6 mr-3 text-tech-green group-hover:scale-125 group-hover:rotate-12 transition-all duration-300" />
+                  <span className="text-lg group-hover:text-white transition-colors duration-300">24/7 Support</span>
                 </div>
               </div>
               <Button 
@@ -222,12 +222,12 @@ export default function Home() {
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
             </div>
-            <div className="relative">
-              <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 shadow-2xl">
+            <div className="relative group cursor-pointer">
+              <div className="bg-white/10 backdrop-blur-sm rounded-3xl p-8 shadow-2xl group-hover:bg-white/20 group-hover:scale-105 transition-all duration-500 group-hover:rotate-2">
                 <img
                   src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
                   alt="Technology visualization"
-                  className="w-full h-auto rounded-2xl"
+                  className="w-full h-auto rounded-2xl group-hover:scale-105 group-hover:brightness-110 transition-all duration-500"
                   data-testid="img-technology"
                 />
               </div>
@@ -253,28 +253,28 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {testimonials.map((testimonial, index) => (
-              <Card key={index} className="bg-white dark:bg-gray-800 border-0 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1" data-testid={`card-testimonial-${index}`}>
+              <Card key={index} className="group bg-white dark:bg-gray-800 border-0 shadow-xl hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-4 hover:scale-105 cursor-pointer hover:bg-gradient-to-br hover:from-blue-50 hover:to-indigo-50 dark:hover:from-blue-950/20 dark:hover:to-indigo-950/20" data-testid={`card-testimonial-${index}`}>
                 <CardContent className="p-8">
                   <div className="flex mb-4">
                     {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="h-5 w-5 text-yellow-400 fill-current" />
+                      <Star key={i} className="h-5 w-5 text-yellow-400 fill-current group-hover:scale-110 group-hover:rotate-12 transition-all duration-300" />
                     ))}
                   </div>
-                  <p className="text-gray-700 dark:text-gray-300 text-lg leading-relaxed mb-6" data-testid={`text-testimonial-content-${index}`}>
+                  <p className="text-gray-700 dark:text-gray-300 text-lg leading-relaxed mb-6 group-hover:text-gray-900 dark:group-hover:text-gray-100 transition-colors duration-300" data-testid={`text-testimonial-content-${index}`}>
                     "{testimonial.content}"
                   </p>
                   <div className="flex items-center">
                     <img
                       src={testimonial.image}
                       alt={testimonial.name}
-                      className="w-12 h-12 rounded-full mr-4"
+                      className="w-12 h-12 rounded-full mr-4 group-hover:scale-110 group-hover:ring-4 group-hover:ring-tech-blue/30 transition-all duration-300"
                       data-testid={`img-testimonial-${index}`}
                     />
                     <div>
-                      <div className="font-semibold text-gray-900 dark:text-white" data-testid={`text-testimonial-name-${index}`}>
+                      <div className="font-semibold text-gray-900 dark:text-white group-hover:text-tech-blue transition-colors duration-300" data-testid={`text-testimonial-name-${index}`}>
                         {testimonial.name}
                       </div>
-                      <div className="text-gray-600 dark:text-gray-400" data-testid={`text-testimonial-title-${index}`}>
+                      <div className="text-gray-600 dark:text-gray-400 group-hover:text-gray-800 dark:group-hover:text-gray-200 transition-colors duration-300" data-testid={`text-testimonial-title-${index}`}>
                         {testimonial.title}
                       </div>
                     </div>
@@ -290,7 +290,7 @@ export default function Home() {
       <section className="py-32 bg-gradient-to-r from-gray-900 to-black text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-tech-blue/20 to-tech-blue-dark/20"></div>
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <Award className="h-20 w-20 mx-auto mb-8 text-tech-green" />
+          <Award className="h-20 w-20 mx-auto mb-8 text-tech-green hover:scale-125 hover:rotate-12 transition-all duration-300 cursor-pointer" />
           <h2 className="text-5xl md:text-7xl font-bold mb-8" data-testid="text-cta-title">
             Ready to Transform?
           </h2>

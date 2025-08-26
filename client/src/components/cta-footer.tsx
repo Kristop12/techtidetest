@@ -12,11 +12,12 @@ export default function CTAFooter() {
         </p>
         <Button 
           size="lg"
-          className="bg-tech-green text-white hover:bg-green-600 transition-all duration-300 transform hover:scale-105"
+          className="bg-tech-green text-white hover:bg-green-600 transition-all duration-300 transform hover:scale-105 hover:-translate-y-2 hover:shadow-2xl group"
           data-testid="button-schedule-consultation"
           onClick={() => window.location.href = '/consultation'}
         >
           Schedule Free Consultation
+          <span className="ml-2 group-hover:translate-x-1 transition-transform duration-300">→</span>
         </Button>
       </div>
     </section>

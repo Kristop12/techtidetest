@@ -33,7 +33,7 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-18">
           <div className="flex items-center">
-            <Link to="/" className="flex-shrink-0" data-testid="logo-link">
+            <Link to="/" className="flex-shrink-0 transform hover:scale-105 transition-transform duration-300" data-testid="logo-link">
               <Logo />
             </Link>
           </div>
@@ -44,10 +44,10 @@ export default function Navigation() {
               <Link
                 key={item.name}
                 to={item.path}
-                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 ${
+                className={`px-3 py-2 rounded-md text-sm font-medium transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 ${
                   location === item.path
-                    ? 'text-tech-blue bg-accent'
-                    : 'text-foreground hover:text-tech-blue hover:bg-accent'
+                    ? 'text-tech-blue bg-accent scale-105'
+                    : 'text-foreground hover:text-tech-blue hover:bg-accent hover:shadow-lg'
                 }`}
                 data-testid={`nav-${item.name.toLowerCase()}`}
               >
@@ -56,7 +56,7 @@ export default function Navigation() {
             ))}
             <ThemeToggle />
             <Button 
-              className="bg-tech-blue text-white hover:bg-tech-blue-dark dark:bg-tech-blue dark:text-white dark:hover:bg-tech-blue-dark" 
+              className="bg-tech-blue text-white hover:bg-tech-blue-dark dark:bg-tech-blue dark:text-white dark:hover:bg-tech-blue-dark transform hover:scale-105 hover:-translate-y-1 hover:shadow-lg transition-all duration-300" 
               data-testid="button-get-started"
               onClick={() => window.location.href = '/consultation'}
             >

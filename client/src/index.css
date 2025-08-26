@@ -150,4 +150,91 @@ html {
   .bg-tech-bg {
     background-color: var(--tech-bg);
   }
+
+  /* Grid pattern for background */
+  .bg-grid-pattern {
+    background-image: 
+      linear-gradient(90deg, rgba(0,0,0,0.1) 1px, transparent 1px),
+      linear-gradient(rgba(0,0,0,0.1) 1px, transparent 1px);
+    background-size: 100px 100px;
+  }
+
+  .bg-circuit-pattern {
+    background-image: 
+      radial-gradient(circle at 25px 25px, rgba(255,255,255,0.1) 2px, transparent 2px),
+      radial-gradient(circle at 75px 75px, rgba(255,255,255,0.1) 2px, transparent 2px);
+    background-size: 100px 100px;
+  }
+
+  /* Custom hover animations */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes glow {
+    0%, 100% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.5); }
+    50% { box-shadow: 0 0 40px rgba(59, 130, 246, 0.8); }
+  }
+
+  @keyframes pulse-bg {
+    0%, 100% { background-size: 100% 100%; }
+    50% { background-size: 110% 110%; }
+  }
+
+  @keyframes shimmer {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+  }
+
+  @keyframes bounce-smooth {
+    0%, 20%, 53%, 80%, 100% {
+      transform: translate3d(0,0,0);
+    }
+    40%, 43% {
+      transform: translate3d(0,-15px,0);
+    }
+    70% {
+      transform: translate3d(0,-7px,0);
+    }
+    90% {
+      transform: translate3d(0,-2px,0);
+    }
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite;
+  }
+
+  .animate-pulse-bg {
+    animation: pulse-bg 2s ease-in-out infinite;
+  }
+
+  .animate-bounce-smooth {
+    animation: bounce-smooth 2s infinite;
+  }
+
+  .hover-shimmer:hover::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    animation: shimmer 0.8s ease-out;
+  }
+
+  /* Enhanced transitions */
+  .transition-all-smooth {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+
+  .transition-transform-smooth {
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
 }
