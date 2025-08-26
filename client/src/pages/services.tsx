@@ -111,28 +111,28 @@ export default function Services() {
                     <div className="text-tech-blue mb-6">
                       <IconComponent className="h-16 w-16" />
                     </div>
-                    <h2 className="text-3xl font-bold text-gray-900 mb-4" data-testid={`text-service-title-${index}`}>
+                    <h2 className="text-3xl font-bold text-foreground dark:text-foreground mb-4" data-testid={`text-service-title-${index}`}>
                       {service.title}
                     </h2>
-                    <p className="text-lg text-tech-gray mb-6" data-testid={`text-service-description-${index}`}>
+                    <p className="text-lg text-muted-foreground dark:text-muted-foreground mb-6" data-testid={`text-service-description-${index}`}>
                       {service.description}
                     </p>
                     
-                    <h3 className="text-xl font-semibold text-gray-900 mb-4">Key Benefits:</h3>
+                    <h3 className="text-xl font-semibold text-foreground dark:text-foreground mb-4">Key Benefits:</h3>
                     <ul className="space-y-2 mb-6">
                       {service.benefits.map((benefit, benefitIndex) => (
                         <li key={benefitIndex} className="flex items-start" data-testid={`text-benefit-${index}-${benefitIndex}`}>
                           <CheckCircle className="text-tech-green mr-2 h-5 w-5 mt-0.5 flex-shrink-0" />
-                          <span className="text-tech-gray">{benefit}</span>
+                          <span className="text-muted-foreground dark:text-muted-foreground">{benefit}</span>
                         </li>
                       ))}
                     </ul>
                     
                     <div className="mb-6">
-                      <h4 className="font-semibold text-gray-900 mb-2">Technologies:</h4>
+                      <h4 className="font-semibold text-foreground dark:text-foreground mb-2">Technologies:</h4>
                       <div className="flex flex-wrap gap-2">
                         {service.technologies.map((tech, techIndex) => (
-                          <Badge key={techIndex} variant="secondary" className="bg-tech-bg text-tech-blue" data-testid={`badge-tech-${index}-${techIndex}`}>
+                          <Badge key={techIndex} variant="secondary" className="bg-muted text-tech-blue" data-testid={`badge-tech-${index}-${techIndex}`}>
                             {tech}
                           </Badge>
                         ))}

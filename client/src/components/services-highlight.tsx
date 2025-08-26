@@ -37,13 +37,13 @@ const services = [
 
 export default function ServicesHighlight() {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-background dark:bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4" data-testid="text-services-title">
+          <h2 className="text-3xl md:text-4xl font-bold text-foreground dark:text-foreground mb-4" data-testid="text-services-title">
             Our Core Services
           </h2>
-          <p className="text-xl text-tech-gray max-w-3xl mx-auto" data-testid="text-services-description">
+          <p className="text-xl text-muted-foreground dark:text-muted-foreground max-w-3xl mx-auto" data-testid="text-services-description">
             Comprehensive IT solutions designed to modernize your business operations and drive sustainable growth
           </p>
         </div>
@@ -52,17 +52,17 @@ export default function ServicesHighlight() {
           {services.map((service, index) => {
             const IconComponent = service.icon;
             return (
-              <Card key={index} className="bg-tech-bg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 group" data-testid={`card-service-${index}`}>
+              <Card key={index} className="bg-card dark:bg-card hover:shadow-xl dark:hover:shadow-white/5 transition-all duration-300 transform hover:-translate-y-2 group" data-testid={`card-service-${index}`}>
                 <CardHeader>
                   <div className="text-tech-blue mb-4 group-hover:scale-110 transition-transform duration-300">
                     <IconComponent className="h-12 w-12" />
                   </div>
-                  <CardTitle className="text-xl font-semibold text-gray-900">
+                  <CardTitle className="text-xl font-semibold text-foreground dark:text-foreground">
                     {service.title}
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <CardDescription className="text-tech-gray mb-6">
+                  <CardDescription className="text-muted-foreground dark:text-muted-foreground mb-6">
                     {service.description}
                   </CardDescription>
                   <Button 

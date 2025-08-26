@@ -15,6 +15,7 @@ Preferred communication style: Simple, everyday language.
 - **Routing**: Wouter for client-side routing with pages for Home, About, Services, and Contact
 - **UI Components**: Shadcn/UI component library with Radix UI primitives for accessibility
 - **Styling**: Tailwind CSS with custom design tokens for TechTide branding (blue/green color scheme)
+- **Theme System**: Dark/light mode support with theme provider and toggle component
 - **State Management**: TanStack Query for server state management
 - **Form Handling**: React Hook Form with Zod validation schemas
 

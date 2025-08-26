@@ -46,26 +46,26 @@ export default function Contact() {
   return (
     <div className="pt-8">
       {/* Hero Section */}
-      <section className="py-16 bg-tech-bg">
+      <section className="py-16 bg-muted dark:bg-muted">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6" data-testid="text-contact-hero-title">
+          <h1 className="text-4xl md:text-5xl font-bold text-foreground dark:text-foreground mb-6" data-testid="text-contact-hero-title">
             Get In Touch
           </h1>
-          <p className="text-xl text-tech-gray max-w-3xl mx-auto" data-testid="text-contact-hero-description">
+          <p className="text-xl text-muted-foreground dark:text-muted-foreground max-w-3xl mx-auto" data-testid="text-contact-hero-description">
             Ready to transform your business with cutting-edge IT solutions? Our team of experts is here to help you digitize, automate, and innovate.
           </p>
         </div>
       </section>
 
       {/* Contact Form and Info */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-background dark:bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Contact Form */}
             <div>
               <Card>
                 <CardHeader>
-                  <CardTitle className="text-3xl font-bold text-gray-900" data-testid="text-contact-form-title">
+                  <CardTitle className="text-3xl font-bold text-foreground dark:text-foreground" data-testid="text-contact-form-title">
                     Send Us a Message
                   </CardTitle>
                   <CardDescription>
@@ -144,7 +144,7 @@ export default function Contact() {
 
             {/* Contact Information */}
             <div>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6" data-testid="text-contact-info-title">
+              <h2 className="text-3xl font-bold text-foreground dark:text-foreground mb-6" data-testid="text-contact-info-title">
                 Contact Information
               </h2>
               
@@ -152,26 +152,26 @@ export default function Contact() {
                 <div className="flex items-start space-x-4" data-testid="contact-info-email">
                   <Mail className="text-tech-blue h-6 w-6 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-gray-900">Email</h3>
-                    <p className="text-tech-gray">info@techtideinnovations.com</p>
-                    <p className="text-tech-gray">support@techtideinnovations.com</p>
+                    <h3 className="font-semibold text-foreground dark:text-foreground">Email</h3>
+                    <p className="text-muted-foreground dark:text-muted-foreground">info@techtideinnovations.com</p>
+                    <p className="text-muted-foreground dark:text-muted-foreground">support@techtideinnovations.com</p>
                   </div>
                 </div>
                 
                 <div className="flex items-start space-x-4" data-testid="contact-info-phone">
                   <Phone className="text-tech-blue h-6 w-6 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-gray-900">Phone</h3>
-                    <p className="text-tech-gray">+1 (555) 123-4567</p>
-                    <p className="text-tech-gray">+1 (555) 123-4568 (Support)</p>
+                    <h3 className="font-semibold text-foreground dark:text-foreground">Phone</h3>
+                    <p className="text-muted-foreground dark:text-muted-foreground">+1 (555) 123-4567</p>
+                    <p className="text-muted-foreground dark:text-muted-foreground">+1 (555) 123-4568 (Support)</p>
                   </div>
                 </div>
                 
                 <div className="flex items-start space-x-4" data-testid="contact-info-address">
                   <MapPin className="text-tech-blue h-6 w-6 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-gray-900">Address</h3>
-                    <p className="text-tech-gray">
+                    <h3 className="font-semibold text-foreground dark:text-foreground">Address</h3>
+                    <p className="text-muted-foreground dark:text-muted-foreground">
                       123 Technology Drive<br />
                       Innovation Center, Suite 400<br />
                       San Francisco, CA 94105
@@ -182,8 +182,8 @@ export default function Contact() {
                 <div className="flex items-start space-x-4" data-testid="contact-info-hours">
                   <Clock className="text-tech-blue h-6 w-6 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-gray-900">Business Hours</h3>
-                    <p className="text-tech-gray">
+                    <h3 className="font-semibold text-foreground dark:text-foreground">Business Hours</h3>
+                    <p className="text-muted-foreground dark:text-muted-foreground">
                       Monday - Friday: 8:00 AM - 6:00 PM PST<br />
                       Saturday: 9:00 AM - 2:00 PM PST<br />
                       Sunday: Closed
@@ -194,7 +194,7 @@ export default function Contact() {
               
               {/* Social Media Links */}
               <div>
-                <h3 className="font-semibold text-gray-900 mb-4" data-testid="text-follow-us">Follow Us</h3>
+                <h3 className="font-semibold text-foreground dark:text-foreground mb-4" data-testid="text-follow-us">Follow Us</h3>
                 <div className="flex space-x-4">
                   <Button variant="outline" size="icon" className="text-tech-blue hover:text-tech-blue-dark" data-testid="link-facebook">
                     <Facebook className="h-5 w-5" />
