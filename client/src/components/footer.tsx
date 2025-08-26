@@ -34,6 +34,8 @@ export default function Footer() {
               <li><Link to="/" className="text-gray-300 dark:text-gray-400 hover:text-tech-green transition-colors duration-200" data-testid="link-footer-home">Home</Link></li>
               <li><Link to="/about" className="text-gray-300 dark:text-gray-400 hover:text-tech-green transition-colors duration-200" data-testid="link-footer-about">About</Link></li>
               <li><Link to="/services" className="text-gray-300 dark:text-gray-400 hover:text-tech-green transition-colors duration-200" data-testid="link-footer-services">Services</Link></li>
+              <li><Link to="/portfolio" className="text-gray-300 dark:text-gray-400 hover:text-tech-green transition-colors duration-200" data-testid="link-footer-portfolio">Portfolio</Link></li>
+              <li><Link to="/blog" className="text-gray-300 dark:text-gray-400 hover:text-tech-green transition-colors duration-200" data-testid="link-footer-blog">Blog</Link></li>
               <li><Link to="/contact" className="text-gray-300 dark:text-gray-400 hover:text-tech-green transition-colors duration-200" data-testid="link-footer-contact">Contact</Link></li>
             </ul>
           </div>
