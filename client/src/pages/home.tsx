@@ -83,7 +83,7 @@ export default function Home() {
       <section className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-100 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900">
         <div className="absolute inset-0 bg-grid-pattern opacity-5 dark:opacity-10"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-6xl md:text-8xl font-bold mb-8 leading-tight cursor-pointer" data-testid="text-hero-title">
+          <h1 className="text-6xl md:text-8xl font-bold mb-8 leading-tight cursor-pointer animate-on-load animate-fade-in-up" data-testid="text-hero-title">
             <span className="block bg-gradient-to-r from-gray-900 via-tech-blue to-tech-blue-dark dark:from-white dark:via-blue-400 dark:to-blue-300 bg-clip-text text-transparent hover:from-tech-blue hover:via-tech-green hover:to-purple-600 dark:hover:from-tech-green dark:hover:via-yellow-400 dark:hover:to-pink-500 transition-all duration-700 ease-in-out transform hover:scale-105 hover:-translate-y-2">
               Think Different.
             </span>
@@ -93,12 +93,12 @@ export default function Home() {
             </span>
           </h1>
           
-          <p className="text-2xl md:text-3xl text-gray-600 dark:text-gray-300 mb-12 max-w-4xl mx-auto font-light leading-relaxed" data-testid="text-hero-subtitle">
+          <p className="text-2xl md:text-3xl text-gray-600 dark:text-gray-300 mb-12 max-w-4xl mx-auto font-light leading-relaxed animate-on-load animate-fade-in-up delay-200" data-testid="text-hero-subtitle">
             Transform your business with innovative IT solutions that drive real results. 
             From concept to deployment, we make technology work for you.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-6 justify-center mb-16">
+          <div className="flex flex-col sm:flex-row gap-6 justify-center mb-16 animate-on-load animate-fade-in-up delay-400">
             <Button 
               size="lg"
               className="group bg-tech-blue text-white hover:bg-tech-blue-dark text-lg px-8 py-4 rounded-full transition-all duration-300 transform hover:scale-105 shadow-xl hover:shadow-2xl"
@@ -115,7 +115,7 @@ export default function Home() {
           </div>
           
           {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto animate-on-load animate-fade-in-up delay-600">
             {heroStats.map((stat, index) => (
               <div key={index} className="text-center group cursor-pointer transform hover:scale-110 hover:-translate-y-2 transition-all duration-300" data-testid={`stat-${index}`}>
                 <div className="text-4xl md:text-5xl font-bold text-tech-blue mb-2 group-hover:text-tech-blue-dark transition-colors duration-300 group-hover:scale-125">{stat.value}</div>
@@ -129,7 +129,7 @@ export default function Home() {
       {/* Services Showcase - Premium Cards */}
       <section className="py-32 bg-white dark:bg-gray-950">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-20">
+          <div className="text-center mb-20 animate-on-load animate-fade-in-up delay-200">
             <Badge className="mb-6 bg-tech-green/10 text-tech-green border-tech-green/20" data-testid="badge-services">
               Our Expertise
             </Badge>
@@ -145,7 +145,7 @@ export default function Home() {
             {services.map((service, index) => {
               const IconComponent = service.icon;
               return (
-                <Card key={index} className="group bg-gradient-to-br from-white to-gray-50 dark:from-gray-900 dark:to-gray-800 border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:-translate-y-4 hover:scale-105 overflow-hidden cursor-pointer hover:bg-gradient-to-br hover:from-blue-50 hover:to-indigo-50 dark:hover:from-blue-950/20 dark:hover:to-indigo-950/20" data-testid={`card-service-${index}`}>
+                <Card key={index} className={`group bg-gradient-to-br from-white to-gray-50 dark:from-gray-900 dark:to-gray-800 border-0 shadow-2xl hover:shadow-3xl transition-all duration-500 transform hover:-translate-y-4 hover:scale-105 overflow-hidden cursor-pointer hover:bg-gradient-to-br hover:from-blue-50 hover:to-indigo-50 dark:hover:from-blue-950/20 dark:hover:to-indigo-950/20 animate-on-load animate-scale-in ${index === 0 ? 'delay-300' : index === 1 ? 'delay-400' : index === 2 ? 'delay-500' : 'delay-600'}`} data-testid={`card-service-${index}`}>
                   <div className="aspect-video overflow-hidden">
                     <img
                       src={service.image}
