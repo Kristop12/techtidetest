@@ -10,7 +10,7 @@ const Logo = () => (
     <img 
       src={logoPath}
       alt="TechTide Innovations Logo"
-      className="h-10 w-auto"
+      className="h-14 w-auto"
     />
   </div>
 );
@@ -31,7 +31,7 @@ export default function Navigation() {
   return (
     <nav className="bg-background shadow-lg dark:shadow-white/5 sticky top-0 z-50 border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between h-16">
+        <div className="flex justify-between h-18">
           <div className="flex items-center">
             <Link to="/" className="flex-shrink-0" data-testid="logo-link">
               <Logo />
