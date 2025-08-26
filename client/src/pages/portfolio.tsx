@@ -99,10 +99,42 @@ const portfolioProjects = [
     ],
     image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
     category: "Logistics"
+  },
+  {
+    title: "Comprehensive Odoo ERP Implementation",
+    client: "TechManufacturing Corp",
+    industry: "Manufacturing",
+    duration: "18 months",
+    teamSize: "8 developers",
+    technologies: ["Odoo", "Python", "PostgreSQL", "JavaScript", "XML", "Custom Modules"],
+    description: "Complete business transformation with integrated Odoo ERP covering sales, inventory, manufacturing, HR, and accounting processes.",
+    results: [
+      "85% improvement in operational efficiency",
+      "60% reduction in manual data entry",
+      "Real-time visibility across all departments"
+    ],
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    category: "ERP"
+  },
+  {
+    title: "Advanced CRM & Project Management Suite",
+    client: "GrowthTech Solutions",
+    industry: "Consulting",
+    duration: "12 months",
+    teamSize: "6 developers",
+    technologies: ["Salesforce", "Monday.com", "Custom APIs", "Power BI", "Integration Platform"],
+    description: "Integrated CRM and project management solution connecting customer relationships with project delivery and resource planning.",
+    results: [
+      "200% increase in lead conversion rates",
+      "90% improvement in project delivery times",
+      "Unified view of customer journey and project status"
+    ],
+    image: "https://images.unsplash.com/photo-1553484771-371a605b060b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+    category: "CRM/PMS"
   }
 ];
 
-const industryCategories = ["All", "Healthcare", "Retail", "Manufacturing", "Finance", "Education", "Logistics"];
+const industryCategories = ["All", "Healthcare", "Retail", "Manufacturing", "Finance", "Education", "Logistics", "ERP", "CRM/PMS"];
 
 export default function Portfolio() {
   return (

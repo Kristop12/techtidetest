@@ -34,6 +34,9 @@ const consultationBenefits = [
 
 const serviceAreas = [
   "Custom Software Development",
+  "Project Management System (PMS)",
+  "Customer Relationship Management (CRM)",
+  "Odoo ERP Implementation",
   "Cloud Migration & Infrastructure",
   "Business Process Automation",
   "IT Consulting & Strategy",

@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import CTAFooter from "@/components/cta-footer";
-import { Code, Cloud, Zap, Lightbulb, BarChart3, Shield, CheckCircle } from "lucide-react";
+import { Code, Cloud, Zap, Lightbulb, BarChart3, Shield, CheckCircle, Kanban, Users, Settings } from "lucide-react";
 
 const services = [
   {
@@ -68,6 +68,48 @@ const services = [
     technologies: ["Power BI", "Tableau", "SQL Server", "Python", "R"],
     icon: BarChart3,
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400"
+  },
+  {
+    title: "Project Management System (PMS)",
+    description: "Comprehensive project management solutions that streamline workflows, track progress, and ensure successful project delivery across your organization.",
+    benefits: [
+      "Real-time project tracking and reporting",
+      "Resource allocation and scheduling optimization",
+      "Team collaboration and communication tools",
+      "Budget management and cost control",
+      "Automated notifications and milestone alerts"
+    ],
+    technologies: ["Microsoft Project", "Jira", "Asana", "Monday.com", "Custom PMS Solutions"],
+    icon: Kanban,
+    image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400"
+  },
+  {
+    title: "Customer Relationship Management (CRM)",
+    description: "Advanced CRM systems that help you manage customer interactions, optimize sales pipelines, and build lasting relationships that drive business growth.",
+    benefits: [
+      "360-degree customer view and insights",
+      "Sales pipeline automation and tracking",
+      "Lead scoring and nurturing workflows",
+      "Customer service integration and ticketing",
+      "Advanced analytics and performance reporting"
+    ],
+    technologies: ["Salesforce", "HubSpot", "Pipedrive", "Custom CRM Development", "API Integrations"],
+    icon: Users,
+    image: "https://images.unsplash.com/photo-1553484771-371a605b060b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400"
+  },
+  {
+    title: "Odoo ERP Implementation",
+    description: "Complete Odoo ERP solutions covering all business processes from accounting and inventory to HR, e-commerce, and manufacturing management.",
+    benefits: [
+      "Integrated business management platform",
+      "Customizable modules and workflows",
+      "Real-time business intelligence and reporting",
+      "Multi-company and multi-currency support",
+      "Seamless third-party system integrations"
+    ],
+    technologies: ["Odoo", "Python", "PostgreSQL", "XML", "JavaScript", "Custom Module Development"],
+    icon: Settings,
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400"
   },
   {
     title: "Cybersecurity Solutions",

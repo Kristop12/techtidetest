@@ -32,22 +32,22 @@ const services = [
     image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
   },
   {
-    icon: Cloud,
-    title: "Cloud Migration & Infrastructure",
-    description: "Seamless transition to scalable cloud environments",
-    image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+    icon: Cog,
+    title: "Project Management Systems",
+    description: "Streamline workflows and track project success",
+    image: "https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
   },
   {
-    icon: Zap,
-    title: "Business Process Automation",
-    description: "Streamline operations with intelligent automation",
-    image: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+    icon: Users,
+    title: "CRM & Customer Management",
+    description: "Build stronger relationships with advanced CRM solutions",
+    image: "https://images.unsplash.com/photo-1553484771-371a605b060b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
   },
   {
-    icon: Shield,
-    title: "Cybersecurity Solutions",
-    description: "Comprehensive protection for your digital assets",
-    image: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+    icon: BarChart3,
+    title: "Odoo ERP Implementation",
+    description: "Complete business management with integrated ERP",
+    image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
   }
 ];
 
